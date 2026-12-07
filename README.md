@@ -13,7 +13,7 @@ three stages:
 |-------------|-------------|----------|-------------|
 | 1           | Scanner     | Python   | Completed |
 | 2           | Parser      | Python   | Completed |
-| 3           | Interpreter | Java| In Progress |
+| 3           | Interpreter | Java| Completed |
 
 ## How It Works
 
